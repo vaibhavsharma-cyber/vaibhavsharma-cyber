@@ -12,7 +12,6 @@ Hi 👋 I'm Vaibhav Sharma
 Cybersecurity Student | Aspiring Penetration Tester
 </h3>
 
-
 <p align="center">
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Courier+New&size=22&duration=3000&pause=800&color=00FF99&center=true&vCenter=true&width=600&lines=Cybersecurity+Student;Learning+VAPT;Exploring+Web+Security;Aspiring+Penetration+Tester"/>
