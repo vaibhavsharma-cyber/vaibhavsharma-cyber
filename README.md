@@ -90,14 +90,6 @@ Worked on:
 
 ---
 
-## 🚀 Portfolio
-
-🌐 Website:
-
-(Add your Vercel link here)
-
-
----
 
 ## 📚 Currently Learning
 
@@ -109,17 +101,6 @@ Worked on:
 
 ---
 
-## 📊 GitHub Stats
-
-
-<p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=vaibhavsharma-cyber&show_icons=true&theme=dark"/>
-
-</p>
-
-
----
 
 ## 🤝 Connect With Me
 
